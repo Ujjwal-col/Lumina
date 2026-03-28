@@ -1,17 +1,16 @@
-'use client';
-import { useState } from 'react';
-import { useRouter } from 'next/navigation';
-import Navbar from '@/components/Navbar';
+import { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
+import Navbar from '../components/Navbar'
 
 export default function Checkout() {
-  const router = useRouter();
-  const [loading, setLoading] = useState(false);
+  const navigate = useNavigate()
+  const [loading, setLoading] = useState(false)
 
   const handleCheckout = (e: React.FormEvent) => {
-    e.preventDefault();
-    setLoading(true);
-    setTimeout(() => router.push('/success'), 1500); // Mocks the API call
-  };
+    e.preventDefault()
+    setLoading(true)
+    setTimeout(() => navigate('/success'), 1500)
+  }
 
   return (
     <div className="min-h-screen bg-slate-950">
@@ -29,5 +28,5 @@ export default function Checkout() {
         </div>
       </div>
     </div>
-  );
+  )
 }

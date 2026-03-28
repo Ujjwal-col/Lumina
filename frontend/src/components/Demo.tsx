@@ -9,5 +9,5 @@ export default function Demo() {
         </div>
       </div>
     </section>
-  );
+  )
 }

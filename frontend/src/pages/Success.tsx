@@ -1,5 +1,5 @@
-import Link from 'next/link';
-import Navbar from '@/components/Navbar';
+import { Link } from 'react-router-dom'
+import Navbar from '../components/Navbar'
 
 export default function Success() {
   return (
@@ -10,8 +10,8 @@ export default function Success() {
         <p className="text-slate-400 max-w-md mb-8">
           Thank you for supporting Lumina. We'll email you when the first batch ships.
         </p>
-        <Link href="/" className="px-8 py-3 bg-slate-800 rounded-full font-medium">Return Home</Link>
+        <Link to="/" className="px-8 py-3 bg-slate-800 rounded-full font-medium">Return Home</Link>
       </div>
     </div>
-  );
+  )
 }

@@ -4,7 +4,7 @@ export default function Features() {
     { title: "Zero-Latency Cloud Brain", desc: "Real-time voice conversations powered by advanced LLMs on a lightweight Wi-Fi architecture.", icon: "⚡" },
     { title: "Spiritual Avatar Mode", desc: "Access philosophical texts for daily wisdom and mental clarity.", icon: "✨" },
     { title: "Dynamic Expressions", desc: "Lumina's screen reacts natively to your tone of voice and conversation context.", icon: "👀" }
-  ];
+  ]
 
   return (
     <section className="py-24 px-4 bg-slate-900">
@@ -21,5 +21,5 @@ export default function Features() {
         </div>
       </div>
     </section>
-  );
+  )
 }
